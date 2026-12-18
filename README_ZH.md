@@ -41,7 +41,7 @@
 - **Windows 10 / 11（64 位）** — 无需安装 Python 环境。
 
 ### 安装步骤
-1. 前往 [**Releases**](https://github.com/your-username/your-repo/releases/latest) 页面下载最新的 `.zip` 压缩包（例如 `TG-Downloader-v1.0-win64.zip`）。
+1. 前往 [**Releases**](https://github.com/Pak2Down/tg-downloadder/releases/latest) 页面下载最新的 `.zip` 压缩包（例如 `TG-Downloader-v1.0-win64.zip`）。
 2. 将压缩包解压到任意文件夹。
    > **注意：** 请确保 `TG-Downloader-v1.0.exe` 与 `_internal` 文件夹处于同一目录下，切勿单独移动 `.exe` 文件。
 
