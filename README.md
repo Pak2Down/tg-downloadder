@@ -41,7 +41,7 @@ A high-speed desktop Telegram media downloader built with Python, CustomTkinter,
 - **Windows 10 / 11 (64-bit)** — No Python installation required.
 
 ### How to Install
-1. Go to the [**Releases**](https://github.com/your-username/your-repo/releases/latest) page and download the latest `.zip` package (e.g., `TG-Downloader-v1.0-win64.zip`).
+1. Go to the [**Releases**](https://github.com/Pak2Down/tg-downloadder/releases/latest) page and download the latest `.zip` package (e.g., `TG-Downloader-v1.0-win64.zip`).
 2. Extract the `.zip` archive to any folder on your computer.
    > **Important:** Keep `TG-Downloader-v1.0.exe` and the `_internal` folder together in the same directory.
 
